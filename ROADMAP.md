@@ -71,6 +71,27 @@ Device coverage is the gap. The owner's rule is iOS **and** Android, phone **and
 - [ ] Wait for the Let's Encrypt certificate, then enable Enforce HTTPS
 - [ ] Re-run the live check against the new hostname
 
+## Promo video — awaiting the owner's decision
+
+Not part of the app. Files live in `~/Desktop/Capcut_2026/dot-calendar-video` and on the NAS
+under `olaCreative/dot-calendar/video`.
+
+- [x] Recorded from the live site with Playwright, not generated. 1080×1440, the owner's
+      format. The recording script is kept, so any scene can be re-shot by changing it
+- [x] Second cut is a story, not a feature list: one woman's December, where each feature
+      appears because the story needs it — the meeting moves from Wednesday to Thursday, so
+      the drag is shown; its hour changes, so editing is shown. 33 seconds, silent
+- [x] A numbered storyboard sheet was made so scenes can be approved by number
+- [ ] **Owner is thinking it over.** Nothing proceeds until she responds
+- [ ] After approval: narration (~100 credits) re-recorded against the final scene lengths,
+      then music (160 credits). Context shots, if wanted, come from ChatGPT and cost no
+      Magnific credits — that is why the rulebook puts images there
+- [ ] Open question raised with her: 33s against the 15–25s that works on Instagram.
+      Dropping the panel and theme scenes would reach 25s without breaking the story
+
+**Magnific credits spent so far: 172**, on the first narration, which the story cut replaces.
+Approved ceiling was 294; a new ceiling of 450 was requested and not yet granted.
+
 ## Later, if the owner asks
 
 - Sync across devices — costed in `docs/sync-options.md` (25 Nov 2026). Free at this size;
