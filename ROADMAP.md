@@ -54,9 +54,9 @@ Device coverage is the gap. The owner's rule is iOS **and** Android, phone **and
   known, should it ever come up: on an iPad in portrait the month runs past the fold, and
   the reserved space for the hidden numeral leaves a gap above the month. Neither is to be
   fixed by changing the design. Do not enlarge the month name to fill that gap.
-- [ ] Decide the weekday spelling: the reference shows `Sun`, the app renders `SUN` because
-      `WD3` holds uppercase strings. Changing it touches the weekday row too, in four
-      languages
+- [x] Weekday spelling settled: `WD3` holds mixed case (`Sun`, `Paz`, `Dom`, `Dg`) and the
+      weekday row is uppercased in CSS, so one dictionary serves both. Shipped 25 Nov; the
+      box was left unticked
 - [ ] Check the reminder flow survives a real overnight gap (fires at the right local time,
       `fired` state not replayed)
 - [x] Reminder delivery settled: no push when the app is closed. Stays opt-in, and `.ics`
