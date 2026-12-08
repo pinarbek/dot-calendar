@@ -1,0 +1,13 @@
+Dot Calendar. İki bin yirmi yedi takvimi. Tarayıcıda açılır, telefona uygulama gibi kurulur.
+Bir güne dokun, notunu yaz.
+Kategorisini seç. Ya da kendi rengini.
+Saatini ver, zamanı gelince hatırlatsın.
+Aynı güne birden fazla not girebilirsin. Her birinin kendi saati, kendi rengi.
+Gün ilerledikçe daire sıradaki nota geçer.
+Planın değişti mi? Notu sürükle, başka güne taşı.
+Yazdığın notu istediğin an açıp değiştirebilirsin.
+Zamanı gelen hatırlatma ekranda belirir.
+Notlar paneli ayın tamamını tek yerde gösterir.
+Koyu tema böyle. Açık temayı tercih edersen o da var.
+İnternetsiz çalışır. Notların cihazında kalır, hiçbir yere gönderilmez.
+Dot Calendar. ola CREATIVE.

@@ -35,6 +35,7 @@ assets/                 ola | CREATIVE logo (trimmed white PNG + the original)
 netlify.toml            Static hosting config for Netlify
 tests/smoke.py          Playwright smoke test (renders 4 languages, both themes, reminders)
 docs/                   Illustration prompts, and the costed sync options (sync-options.md)
+tools/                  The promo video: the script that records it, and how to re-cut it
 archive/                Earlier design directions (illustrated, typographic poster), kept for reference
 CLAUDE.md               Context and conventions for continuing the work with Claude Code
 ```

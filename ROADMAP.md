@@ -82,7 +82,9 @@ under `olaCreative/dot-calendar/video`.
       appears because the story needs it — the meeting moves from Wednesday to Thursday, so
       the drag is shown; its hour changes, so editing is shown. 33 seconds, silent
 - [x] A numbered storyboard sheet was made so scenes can be approved by number
-- [ ] **Owner is thinking it over.** Nothing proceeds until she responds
+- [x] **Owner: "okay for now"** (8 Dec). The story cut stands as it is. She may want a
+      different one later, so the recording script and the narration are now committed
+      under `tools/`, with what was learned shooting it
 - [ ] After approval: narration (~100 credits) re-recorded against the final scene lengths,
       then music (160 credits). Context shots, if wanted, come from ChatGPT and cost no
       Magnific credits — that is why the rulebook puts images there
