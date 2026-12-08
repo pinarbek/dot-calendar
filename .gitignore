@@ -4,3 +4,8 @@ __pycache__/
 tests/output/
 *.log
 .netlify/
+
+# These sit beside the app on disk and on the NAS, not in the repository:
+# the promo video is 60MB of binaries, and the summary is a generated view.
+video/
+dot-calendar-ozet.html
